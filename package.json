@@ -1,0 +1,26 @@
+{
+  "private": true,
+  "scripts": {
+    "build": "next build",
+    "dev": "next dev -p 8080",
+    "start": "next start -p 8080"
+  },
+  "dependencies": {
+    "@discordjs/rest": "^2.3.0",
+    "@microsoft/fetch-event-source": "^2.0.1",
+    "crypto": "^1.0.1",
+    "discord-api-types": "^0.37.90",
+    "formidable": "^3.5.1",
+    "fs": "^0.0.1-security",
+    "next": "latest",
+    "pako": "^2.1.0",
+    "path": "^0.12.7",
+    "pptx-automizer": "^0.4.8",
+    "react": "18.2.0",
+    "xlsx": "^0.18.5",
+    "zlib": "^1.0.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
